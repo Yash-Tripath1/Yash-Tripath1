@@ -22,9 +22,9 @@
 - running open research alongside the apps: simulation and replication studies with code, paper and a Zenodo archive
 - build end to end: a browser engine in Python, a language model trained from scratch, desktop apps on Electron
 - dual degree: **BCA** at University of Lucknow + **BS in Data Science** at IIT Madras 
-- into **AI/ML, automation and cybersecurity**; learning in public, one repo at a time
+- into **AI/ML, automation and cybersecurity**; learning in public
 - reach me on [LinkedIn](https://www.linkedin.com/in/anadi-tripathi-4a33543a6) or through the [portfolio](https://anadi-dev.vercel.app)
-- My student id is 26f2005392@ds.study.iitm.ac.in
+- My student email-id is 26f2005392@ds.study.iitm.ac.in
 
 <!-- OPEN_SOURCE:START -->
 ### open source
@@ -65,7 +65,7 @@
 ```yaml
 languages:   [ Python, TypeScript, JavaScript, HTML/CSS, Luau ]
 frameworks:  [ React, Vite, Node/Express, Tailwind, Electron, three.js ]
-ai_and_data: [ LLM APIs (Groq), model training from scratch, sim + power analysis, llama.cpp, prompt design ]
+ai_and_data: [ LLM APIs, model training from scratch, sim + power analysis, llama.cpp, prompt design ]
 tooling:     [ Linux, Git, Docker, Firebase, Vercel, n8n, Ollama ]
 ```
 

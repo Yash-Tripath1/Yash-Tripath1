@@ -1,6 +1,6 @@
 {
  "user": "Yash-Tripath1",
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "total": 532,
  "current_streak": 2,
  "longest_streak": 12,
@@ -849,6 +849,10 @@
   },
   {
    "date": "2026-12-02",
+   "level": 0
+  },
+  {
+   "date": "2026-12-09",
    "level": 0
   },
   {

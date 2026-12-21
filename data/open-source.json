@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "user": "Yash-Tripath1",
-  "fetched_at": "2026-12-20T08:22:20+00:00",
+  "fetched_at": "2026-12-21T09:08:13+00:00",
   "scope": {
     "visibility": "public",
     "period": "all-time",
@@ -13,8 +13,8 @@
   "stats": {
     "prs_opened": 6,
     "prs_merged": 2,
-    "issues_opened": 9,
-    "external_repos": 12
+    "issues_opened": 10,
+    "external_repos": 13
   },
   "repositories": [
     {
@@ -97,6 +97,13 @@
     {
       "name": "PrefectHQ/fastmcp",
       "url": "https://github.com/PrefectHQ/fastmcp",
+      "prs_opened": 0,
+      "prs_merged": 0,
+      "issues_opened": 1
+    },
+    {
+      "name": "xulabs/edu",
+      "url": "https://github.com/xulabs/edu",
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1

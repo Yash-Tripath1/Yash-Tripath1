@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "user": "Yash-Tripath1",
-  "fetched_at": "2026-12-22T09:08:16+00:00",
+  "fetched_at": "2026-12-23T08:53:28+00:00",
   "scope": {
     "visibility": "public",
     "period": "all-time",
@@ -11,7 +11,7 @@
     "issues_include_prs": false
   },
   "stats": {
-    "prs_opened": 6,
+    "prs_opened": 7,
     "prs_merged": 2,
     "issues_opened": 10,
     "external_repos": 13
@@ -44,6 +44,13 @@
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 2
+    },
+    {
+      "name": "xulabs/edu",
+      "url": "https://github.com/xulabs/edu",
+      "prs_opened": 1,
+      "prs_merged": 0,
+      "issues_opened": 1
     },
     {
       "name": "academa-labs/manimgx",
@@ -97,13 +104,6 @@
     {
       "name": "PrefectHQ/fastmcp",
       "url": "https://github.com/PrefectHQ/fastmcp",
-      "prs_opened": 0,
-      "prs_merged": 0,
-      "issues_opened": 1
-    },
-    {
-      "name": "xulabs/edu",
-      "url": "https://github.com/xulabs/edu",
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1

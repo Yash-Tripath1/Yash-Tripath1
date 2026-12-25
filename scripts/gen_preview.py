@@ -57,8 +57,8 @@ def render_image(tag: str, offline: bool) -> str:
     src, alt = attrs.get("src", ""), html.escape(attrs.get("alt", "Profile asset"), quote=True)
     if src.startswith("data:"):
         return tag
-    if src.endswith("/assets/pollinator.gif"):
-        return f'<img src="assets/pollinator.gif" width="100%" alt="{alt}">'
+    if src.endswith(("calendar-dark.gif", "calendar-light.gif")):
+        return f'<img src="assets/{src.split("/")[-1]}" width="100%" alt="{alt}">'
     embedded = image_bytes(src, offline)
     if not embedded:
         label = alt

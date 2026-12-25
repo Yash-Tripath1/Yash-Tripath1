@@ -1,5 +1,17 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/ml.svg" width="100%" alt="Anadi Tripathi · Machine learning · Neural network, causal attention and Gaussian distribution">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/header-light.svg">
+  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/header-dark.svg" width="100%" alt="Anadi Tripathi · Machine learning and simulation">
+</picture>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/calendar-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/calendar-light.gif">
+  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/calendar-dark.gif" width="100%" alt="A bee follows my public GitHub contribution calendar. Darker or brighter green cells indicate more activity. The amber trail marks recent stops.">
+</picture>
 </div>
 
 <div align="center">
@@ -66,7 +78,3 @@ I fit a four-parameter model to published measurements of sunflowers bending tow
 **[SurfGambit](https://github.com/Yash-Tripath1/SurfGambit)** · Browser engineering
 
 I built a browser in Python to trace a page from raw socket data to pixels, writing the HTML and CSS parsers, layout engine and renderer along the way.
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/pollinator.gif" width="100%" alt="The pollinator. A bee follows my public commit days and turns each active cell gold.">
-</div>

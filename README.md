@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/descent.svg" width="100%" alt="Anadi Tripathi · Machine learning · Gradient descent on a quadratic loss surface">
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/desk.svg" width="100%" alt="Anadi Tripathi · Machine learning · A sunflower, a text generator and a cup of coffee at dusk">
 </div>
 
 <div align="center">
@@ -8,9 +8,9 @@
 
 ### About me
 
-I'm **Anadi**, 19, a machine learning student and co-founder of [Glymph Studio](https://github.com/glymph-studio). I’m pursuing a BS in Data Science at **IIT Madras** and a BCA at the **University of Lucknow**.
+I’m **Anadi**, 19. I train small language models and use simulations to test ideas that look good on paper. I also co-founded [Glymph Studio](https://github.com/glymph-studio).
 
-I like building models from scratch and figuring out where they fail. My research explores how much we can learn from a good fit and whether promising results hold up on fresh data.
+I’m studying Data Science at **IIT Madras** (BS) and Computer Applications at the **University of Lucknow** (BCA).
 
 <!-- OPEN_SOURCE:START -->
 ### Open source
@@ -30,6 +30,29 @@ I like building models from scratch and figuring out where they fail. My researc
 
 **Merged in [tech-pw/cryo #353](https://github.com/tech-pw/cryo/pull/353)** · I fixed a timing bug in the schema viewer so a delayed scroll skips a column that’s been replaced.
 
+### A small experiment
+
+In a simulation, I tested 17 ways to introduce people. A match counted only if both wanted to meet again. After 10 random seeds, one approach looked promising. It asked for clarification before making a match.
+
+**Would you bet on it beating the baseline again?**
+
+<div>
+<details>
+<summary>Reveal what happened on 120 fresh seeds</summary>
+
+<p><strong>The lead disappeared.</strong> The estimated advantage even changed sign.</p>
+<pre>
+                    behind       ahead
+                          │
+  10 original seeds       │██████████████████  +0.1750
+ 120 fresh seeds       ███│                    −0.0326
+                          │
+</pre>
+<p>The bars show the difference in successful introductions per 100 arrivals. The second run gave me little reason to prefer the new policy. With outcomes this rare, picking a winner on a small sample can be misleading.</p>
+<p><a href="https://github.com/Yash-Tripath1/sequential-matching-public-simulator-lab">Inspect the simulator</a> · <a href="https://yash-tripath1.github.io/sequential-matching-public-simulator-lab/">Read the study</a></p>
+</details>
+</div>
+
 ### Featured work
 
 **[Tiny Shakespeare GPT](https://github.com/Yash-Tripath1/Shakespeare-GPT)** · Language modeling
@@ -40,10 +63,15 @@ I built a character tokenizer and trained a Transformer from scratch in PyTorch 
 
 I fit a four-parameter model to published measurements of sunflowers bending toward light. Different parameter combinations can produce nearly identical curves, which limits what we can infer from stem angles alone.
 
-**[Sequential matching](https://github.com/Yash-Tripath1/sequential-matching-public-simulator-lab)** · Replication study · [Read the results ↗](https://yash-tripath1.github.io/sequential-matching-public-simulator-lab/)
-
-A matching policy looked better than the baseline across 10 random seeds. I retested it on **120 fresh seeds** and the apparent advantage disappeared.
-
 **[SurfGambit](https://github.com/Yash-Tripath1/SurfGambit)** · Browser engineering
 
 I built a browser in Python to trace a page from raw socket data to pixels, writing the HTML and CSS parsers, layout engine and renderer along the way.
+
+### Contribution trail
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake.svg" width="100%" alt="A snake weaving through my GitHub contribution calendar">
+</picture>
+</div>

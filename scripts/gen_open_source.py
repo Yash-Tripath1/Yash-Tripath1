@@ -159,24 +159,22 @@ def search_url(query: str, kind: str) -> str:
 
 def readme_block(payload: dict) -> str:
     validate(payload)
-    user = payload["user"]
-    base = f"https://raw.githubusercontent.com/{user}/{user}/main/assets"
+    s = payload["stats"]
     pr_url = search_url(payload["queries"]["prs"], "pullrequests")
     issue_url = search_url(payload["queries"]["issues"], "issues")
     return f"""{START}
-### open source
+### Open source
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="{base}/open-source-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="{base}/open-source-light.svg">
-  <img src="{base}/open-source-dark.svg" alt="{esc(alt_text(payload))}" width="100%">
-</picture>
-
-<sub>Public, all-time activity outside my own account. PRs and issues counted separately.</sub><br>
-<a href="{esc(pr_url)}">Pull requests ↗</a> · <a href="{esc(issue_url)}">Issues ↗</a>
-
+<table>
+<tr>
+<td align="center" width="180"><strong>{s['prs_opened']}</strong><br><a href="{esc(pr_url)}">Pull requests</a></td>
+<td align="center" width="180"><strong>{s['prs_merged']}</strong><br>PRs merged</td>
+<td align="center" width="180"><strong>{s['issues_opened']}</strong><br><a href="{esc(issue_url)}">Issues opened</a></td>
+<td align="center" width="180"><strong>{s['external_repos']}</strong><br>Repositories</td>
+</tr>
+</table>
+<sub>All-time public contributions to repositories outside my account</sub>
 </div>
 {END}"""
 

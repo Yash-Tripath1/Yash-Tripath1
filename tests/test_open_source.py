@@ -130,7 +130,7 @@ class GeneratorTests(unittest.TestCase):
         block = generator.readme_block(payload())
         once = generator.update_readme(original, block)
         self.assertEqual(generator.update_readme(once, block), once)
-        self.assertIn("pull requests merged: 1", once)
+        self.assertIn("<strong>1</strong><br>PRs merged", once)
         self.assertTrue(once.startswith("before"))
         self.assertTrue(once.endswith("after"))
 
@@ -148,7 +148,7 @@ class GeneratorTests(unittest.TestCase):
 class FeaturedWorkTests(unittest.TestCase):
     def test_readme_calls_out_both_research_projects(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
-        section = text.split("### featured work", 1)[1].split("### stack", 1)[0]
+        section = text.split("### Featured work", 1)[1]
         self.assertIn("https://github.com/Yash-Tripath1/Bendlab", section)
         self.assertIn("https://github.com/Yash-Tripath1/sequential-matching-public-simulator-lab", section)
         self.assertIn("https://yash-tripath1.github.io/Bendlab/", section)
@@ -168,7 +168,7 @@ class FeaturedWorkTests(unittest.TestCase):
 class PreviewTests(unittest.TestCase):
     def test_offline_preview_uses_actual_readme_and_embedded_assets(self):
         html = preview.build(offline=True)
-        self.assertIn("running open research alongside the apps", html)
+        self.assertIn("I like building models from scratch", html)
         self.assertLess(html.index('id="open-source"'), html.index('id="featured-work"'))
         self.assertIn("data:image/svg+xml;base64,", html)
         self.assertNotIn('src="https://', html)

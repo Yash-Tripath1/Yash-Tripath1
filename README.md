@@ -1,88 +1,49 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/banner-light.svg">
-  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/banner-dark.svg" alt="Anadi Tripathi, solo developer" width="100%">
-</picture>
-
-<br>
-
-<a href="https://anadi-dev.vercel.app"><img src="https://img.shields.io/badge/portfolio-anadi--dev.vercel.app-212126?style=flat-square&logo=vercel&logoColor=ffffff" height="24"></a>&nbsp;
-<a href="https://www.linkedin.com/in/anadi-tripathi-4a33543a6"><img src="https://img.shields.io/badge/linkedin-anadi--tripathi-212126?style=flat-square&logo=linkedin&logoColor=ffffff" height="24"></a>&nbsp;
-<a href="https://github.com/glymph-studio"><img src="https://img.shields.io/badge/studio-glymph-212126?style=flat-square&logo=github&logoColor=ffffff" height="24"></a>
-
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/descent.svg" width="100%" alt="Anadi Tripathi · Machine learning · Gradient descent on a quadratic loss surface">
 </div>
 
----
+<div align="center">
+<a href="https://anadi-dev.vercel.app">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/anadi-tripathi-4a33543a6">LinkedIn</a> &nbsp; · &nbsp; <a href="https://orcid.org/0009-0002-9827-698X">ORCID</a> &nbsp; · &nbsp; <a href="mailto:26f2005392@ds.study.iitm.ac.in">Email</a>
+</div>
 
-### about
+### About me
 
-- co-founder of **Glymph Studio**, an indie dev collective that ships tools fast and open
-- running open research alongside the apps: simulation and replication studies with code, paper and a Zenodo archive
-- build end to end: a browser engine in Python, a language model trained from scratch, desktop apps on Electron
-- dual degree: **BCA** at University of Lucknow + **BS in Data Science** at IIT Madras 
-- into **AI/ML, automation and cybersecurity**; learning in public
-- reach me on [LinkedIn](https://www.linkedin.com/in/anadi-tripathi-4a33543a6) or through the [portfolio](https://anadi-dev.vercel.app)
-- My student email-id is 26f2005392@ds.study.iitm.ac.in
+I'm **Anadi**, 19, a machine learning student and co-founder of [Glymph Studio](https://github.com/glymph-studio). I’m pursuing a BS in Data Science at **IIT Madras** and a BCA at the **University of Lucknow**.
+
+I like building models from scratch and figuring out where they fail. My research explores how much we can learn from a good fit and whether promising results hold up on fresh data.
 
 <!-- OPEN_SOURCE:START -->
-### open source
+### Open source
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/open-source-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/open-source-light.svg">
-  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/open-source-dark.svg" alt="Open-source mission control. Pull requests opened: 7; pull requests merged: 2; issues opened: 10; external repositories reached: 13. Public, all-time activity outside the user&#x27;s own account." width="100%">
-</picture>
-
-<sub>Public, all-time activity outside my own account. PRs and issues counted separately.</sub><br>
-<a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Apr&amp;type=pullrequests">Pull requests ↗</a> · <a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Aissue&amp;type=issues">Issues ↗</a>
-
+<table>
+<tr>
+<td align="center" width="180"><strong>7</strong><br><a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Apr&amp;type=pullrequests">Pull requests</a></td>
+<td align="center" width="180"><strong>2</strong><br>PRs merged</td>
+<td align="center" width="180"><strong>10</strong><br><a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Aissue&amp;type=issues">Issues opened</a></td>
+<td align="center" width="180"><strong>13</strong><br>Repositories</td>
+</tr>
+</table>
+<sub>All-time public contributions to repositories outside my account</sub>
 </div>
 <!-- OPEN_SOURCE:END -->
 
-### featured work
+**Merged in [tech-pw/cryo #353](https://github.com/tech-pw/cryo/pull/353)** · I fixed a timing bug in the schema viewer so a delayed scroll skips a column that’s been replaced.
 
-**research**
+### Featured work
 
-- [Bendlab](https://github.com/Yash-Tripath1/Bendlab) · simulating and clustering plant responses to light; model fitting exposes parameter degeneracy. [project page ↗](https://yash-tripath1.github.io/Bendlab/)
-- [Sequential matching](https://github.com/Yash-Tripath1/sequential-matching-public-simulator-lab) · reciprocal matching under uncertainty; a non-replication study with full power analysis asking whether a reported policy advantage survives 12× data. [project page ↗](https://yash-tripath1.github.io/sequential-matching-public-simulator-lab/)
+**[Tiny Shakespeare GPT](https://github.com/Yash-Tripath1/Shakespeare-GPT)** · Language modeling
 
-<div align="center">
+I built a character tokenizer and trained a Transformer from scratch in PyTorch to generate text one character at a time.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/featured-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/featured-light.svg">
-  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/featured-dark.svg" alt="Featured projects" width="100%">
-</picture>
+**[BendLab](https://github.com/Yash-Tripath1/Bendlab)** · Model fitting · [Explore the study ↗](https://yash-tripath1.github.io/Bendlab/)
 
-</div>
+I fit a four-parameter model to published measurements of sunflowers bending toward light. Different parameter combinations can produce nearly identical curves, which limits what we can infer from stem angles alone.
 
-### stack
+**[Sequential matching](https://github.com/Yash-Tripath1/sequential-matching-public-simulator-lab)** · Replication study · [Read the results ↗](https://yash-tripath1.github.io/sequential-matching-public-simulator-lab/)
 
-```yaml
-languages:   [ Python, TypeScript, JavaScript, HTML/CSS, Luau ]
-frameworks:  [ React, Vite, Node/Express, Tailwind, Electron, three.js ]
-ai_and_data: [ LLM APIs, model training from scratch, sim + power analysis, llama.cpp, prompt design ]
-tooling:     [ Linux, Git, Docker, Firebase, Vercel, n8n, Ollama ]
-```
+A matching policy looked better than the baseline across 10 random seeds. I retested it on **120 fresh seeds** and the apparent advantage disappeared.
 
-### contributions
+**[SurfGambit](https://github.com/Yash-Tripath1/SurfGambit)** · Browser engineering
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%">
-</picture>
-
-</div>
-
----
-
-<div align="center">
-<sub>banner, featured strip and open-source panel are generated by the scripts in <code>/scripts</code></sub>
-</div>
+I built a browser in Python to trace a page from raw socket data to pixels, writing the HTML and CSS parsers, layout engine and renderer along the way.

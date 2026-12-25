@@ -10,14 +10,6 @@ on:
     # 02:17 UTC every day (~07:47 IST)
     - cron: "17 2 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    # only these paths — the bot's own commit to assets/ and data/ never re-triggers
-    paths:
-      - "scripts/**"
-      - "tests/**"
-      - ".github/workflows/update.yml"
-      - "README.md"
 
 permissions:
   contents: write
@@ -46,17 +38,8 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/fetch_open_source.py --user Yash-Tripath1
 
-      - name: Rebuild mission-control panel and README counters
+      - name: Refresh public contribution counts
         run: python3 scripts/gen_open_source.py --update-readme
-
-      - name: Pull contribution calendar
-        run: python3 scripts/fetch_contributions.py --user Yash-Tripath1
-
-      - name: Rebuild activity graph
-        run: python3 scripts/gen_hero.py
-
-      - name: Rebuild banner
-        run: python3 scripts/gen_banner.py
 
       - name: Commit refreshed assets
         run: |

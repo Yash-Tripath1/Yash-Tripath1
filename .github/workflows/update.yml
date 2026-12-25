@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install GIF renderer
+        run: python3 -m pip install "Pillow>=10.1"
+
       - name: Check profile generators
         run: python3 -m unittest discover -s tests -v
 

@@ -1,6 +1,6 @@
 # Profile maintenance
 
-Edit README.md outside the OPEN_SOURCE markers. The header uses assets/robot.svg. The pollinator shows public commits authored by Yash-Tripath1 over the last 37 weeks in UTC, using GitHub commit search. Run `python scripts/pollinator.py` to refresh it. Reduced motion displays a static calendar.
+Edit README.md outside the OPEN_SOURCE markers. The header uses assets/ml.svg. The pollinator shows public commits authored by Yash-Tripath1 over the last 37 weeks in UTC, using GitHub commit search. Install Pillow with `python -m pip install "Pillow>=10.1"` before running tests or refreshing the animated GIF with `python scripts/pollinator.py`. Keep preview.html beside the assets directory.
 
 The daily workflow runs at 02:17 UTC and also supports manual dispatch. It uses the built-in GitHub token to count public pull requests and issues outside the profile owner's account. Merged pull requests are a subset of submitted pull requests. The repository count covers both issues and pull requests.
 

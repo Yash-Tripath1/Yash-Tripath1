@@ -6,6 +6,8 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from pathlib import Path
+from math import ceil, cos, hypot, pi, sin
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 USER = "Yash-Tripath1"
@@ -38,56 +40,108 @@ def fetch(start, end):
     return Counter((day-start).days for day in commits.values() if start <= day <= end)
 
 
-ink, paper, rust = "#173e32", "#f7f3e7", "#ab4c2e"
+PAPER = "#f7f3e7"
+INK = "#173e32"
+GREEN = ["#e6e4d5", "#bccfb1", "#81aa88", "#467961", INK]
+GOLD = ["#e6e4d5", "#f7d48c", "#edb347", "#d78831", "#ad5227"]
 
 
-def svg(bg, content, height):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {height}">'
-            '<title>The pollinator · Public commits by day</title>'
-            f'<rect width="1000" height="{height}" fill="{bg}"/>{content}</svg>\n')
+def center(day):
+    col, row = divmod(day, 7)
+    return (42 + 25 * col + 12 * (row % 2), 86 + 22 * row)
 
 
-def months(start):
-    labels = []
+def route(days):
+    """Weave down and up successive weeks, touching each active day once."""
     for col in range(37):
-        day = start + dt.timedelta(weeks=col)
-        if day.day <= 7:
-            labels.append(f'<text x="{35+25*col}" y="250" font-family="monospace" font-size="14" fill="{ink}">{day:%b}</text>')
-    return "".join(labels)
+        for row in (range(7) if col % 2 == 0 else reversed(range(7))):
+            day = 7 * col + row
+            if days.get(day):
+                yield day
 
 
-def anim(key,frames,secs,extra=''):
- return f'<style>@media(prefers-reduced-motion:no-preference){{.{key}{{animation:{key} {secs}s linear infinite}}@keyframes {key}{{{frames}}}{extra}}}</style>'
+def tile(draw, day, color):
+    x, y = center(day)
+    draw.polygon([(x + 12*cos(i*pi/3+pi/6), y + 12*sin(i*pi/3+pi/6))
+                  for i in range(6)], fill=color)
 
-def render(days, start):
+
+def board(days, start):
+    image = Image.new("RGB", (1000, 272), PAPER)
+    draw = ImageDraw.Draw(image)
+    small = ImageFont.load_default(size=15)
+    draw.text((33, 14), "The pollinator", font=ImageFont.load_default(size=28), fill=INK)
     end = start + dt.timedelta(days=258)
-    s = (f'<text x="35" y="39" font-family="Georgia,serif" font-size="28" fill="{ink}">The pollinator</text>'
-         f'<text x="965" y="37" text-anchor="end" font-family="monospace" font-size="15" fill="{rust}">'
-         f'{start:%d %b %Y} – {end:%d %b %Y} UTC</text>'
-         '<path stroke="#cac7b4" d="M35 55H965"/>')
-    stops=[];active=[d for d in sorted(days) if days[d]]
-    for d in range(259):
-        x=46+(d//7)*25.1+((d%7)%2)*12.55;y=81+(d%7)*21.6
-        c=['#e5e4d3','#c4d3b1','#7ea386','#396c55',ink][min(days.get(d,0),4)]
-        attr=''
-        if days.get(d):
-            i=active.index(d);p=90*i/len(active)
-            stops.append((p,x,y));attr=f'class="nectar" style="--original:{c};animation-delay:{p*.16:.3f}s"'
-        s+=f'<path {attr} fill="{c}" transform="translate({x:.1f} {y:.1f})" d="M0 -12L10.4 -6V6L0 12L-10.4 6V-6Z"/>'
-    if not stops: return svg(paper,s+months(start),270)
-    frames=''
-    for i,(p,x,y) in enumerate(stops):
-        frames+=f'{p:.2f}%{{transform:translate({x:.1f}px,{y:.1f}px)}}'
-        if i+1<len(stops):
-            _,X,Y=stops[i+1];frames+=f'{p+45/len(stops):.2f}%{{transform:translate({(x+X)/2:.1f}px,{(y+Y)/2-10:.1f}px)}}'
-    frames+=f'90%,94%{{transform:translate({x:.1f}px,{y:.1f}px);opacity:1}}95%,100%{{transform:translate({x:.1f}px,{y:.1f}px);opacity:0}}'
-    s+=anim('bee',frames,16,'.nectar{animation:honey 16s linear infinite}@keyframes honey{0%,5%{fill:#e8aa38}15%,42%{fill:#cf8543}55%,100%{fill:var(--original)}}.wing{animation:flutter .16s alternate infinite}@keyframes flutter{to{transform:scaleY(.48)}}')
-    s+=f'<g class="bee" transform="translate({stops[0][1]} {stops[0][2]})"><g transform="rotate(-14)" stroke="#352c20" stroke-width="1.5"><path d="M-10 0l-9 -2 7 6"/><ellipse rx="13" ry="8" fill="#ffbd37"/><path d="M-7 -7Q-3 1 -7 7M1 -8Q5 0 1 8" stroke-width="4" fill="none"/><circle cx="11" r="5"/><g class="wing" fill="#fffdf1"><ellipse cx="-4" cy="-10" rx="6" ry="10" transform="rotate(-32 -4 -10)"/><ellipse cx="4" cy="-10" rx="5" ry="9" transform="rotate(22 4 -10)"/></g></g></g>'+months(start)
-    return svg(paper, s, 270)
+    draw.text((968, 25), f"{start:%d %b %Y}  -  {end:%d %b %Y} UTC",
+              fill="#a84c2c", anchor="ra", font=small)
+    draw.line((33, 55, 966, 55), fill="#c9c6b9")
+    for day in range(259):
+        tile(draw, day, GREEN[min(4, days.get(day, 0))])
+        date = start + dt.timedelta(days=day)
+        if date.day == 1 and day < 254:
+            draw.text((center(day)[0]-11, 237), date.strftime("%b"), fill=INK, font=small)
+    return image
+
+
+def sprite(up):
+    """Supersample the wings and striped body on a transparent canvas."""
+    img = Image.new("RGBA", (168, 144))
+    d = ImageDraw.Draw(img)
+    dark = "#30261b"
+    d.polygon([(6, 87), (42, 80), (40, 104)], fill=dark)
+    d.ellipse((26, 61, 131, 125), "#ffc342", dark, 7)
+    for x in (50, 80):
+        d.arc((x-30, 57, x+23, 133), -66, 66, dark, 13)
+    d.ellipse((110, 63, 153, 112), dark)
+    d.ellipse((135, 74, 143, 82), PAPER)
+    d.line((129, 68, 139, 48, 151, 46), dark, 5)
+    d.ellipse((146, 41, 156, 51), dark)
+    d.ellipse((42, 6 if up else 40, 86, 78), "#fffdf4", dark, 5)
+    d.ellipse((76, 14 if up else 44, 113, 78), "#fffdf4", dark, 5)
+    return img.resize((42, 36), Image.Resampling.LANCZOS)
+
+
+def frames(days, start):
+    background = board(days, start)
+    draw = ImageDraw.Draw(background)
+    wings = [sprite(False), sprite(True)]
+    previous = (15, 86)
+    tick = 0
+    for day in route(days):
+        x, y = center(day)
+        px, py = previous
+        steps = max(4, ceil(hypot(x-px, y-py)/7))
+        for step in range(1, steps+1):
+            f = step / steps
+            if step == steps:
+                tile(draw, day, GOLD[min(days[day], 4)])
+            frame = background.copy()
+            bee = wings[(tick // 2) % 2]
+            pos = (round(px+(x-px)*f)-21, round(py+(y-py)*f-5*sin(f*pi))-23)
+            frame.paste(bee, pos, bee)
+            yield frame
+            tick += 1
+        previous = (x, y)
+    yield background
+
+
+def save(days, start, path):
+    # Use a single palette so pixels outside the moving bee stay constant.
+    palette = board(days, start)
+    draw = ImageDraw.Draw(palette)
+    for i, color in enumerate(GREEN + GOLD):
+        draw.rectangle((i*25, 0, i*25+20, 20), color)
+    bee = sprite(True)
+    palette.paste(bee, (20, 110), bee)
+    palette = palette.quantize(colors=96)
+    images = (im.quantize(palette=palette, dither=Image.Dither.NONE)
+              for im in frames(days, start))
+    first = next(images)
+    first.save(path, save_all=True, append_images=images, duration=40,
+               loop=0, disposal=1, optimize=False)
 
 
 if __name__ == "__main__":
     today = dt.datetime.now(dt.timezone.utc).date()
     first = today - dt.timedelta(days=258)
-    output = render(fetch(first, today), first)
-    (ROOT / "assets/pollinator.svg").write_text(output, encoding="utf-8")
+    save(fetch(first, today), first, ROOT / "assets/pollinator.gif")

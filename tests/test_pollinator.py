@@ -1,20 +1,24 @@
 import datetime
+import tempfile
 import unittest
-import xml.etree.ElementTree as ET
+from pathlib import Path
 
-from scripts.pollinator import render
+from PIL import Image
+from scripts.pollinator import route, save
 
 
 class CalendarTests(unittest.TestCase):
-    def test_active_days(self):
-        svg = render({0: 1, 35: 5, 258: 3}, datetime.date(2026, 4, 11))
-        ET.fromstring(svg)
-        self.assertEqual(svg.count('class="nectar"'), 3)
-        self.assertIn("25 Dec 2026", svg)
-        self.assertIn("prefers-reduced-motion", svg)
-        self.assertNotIn("COMMITS", svg)
+    def test_serpentine_path_covers_active_days_once(self):
+        days = {0: 2, 6: 1, 7: 1, 13: 4, 15: 0, 258: 6}
+        self.assertEqual(list(route(days)), [0, 6, 13, 7, 258])
 
-    def test_no_activity(self):
-        svg = render({}, datetime.date(2026, 1, 1))
-        ET.fromstring(svg)
-        self.assertNotIn('class="bee"', svg)
+    def test_animation_loops_and_changes_cells(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "test.gif"
+            save({0: 1, 1: 3}, datetime.date(2026, 4, 11), path)
+            with Image.open(path) as image:
+                self.assertEqual(image.info["loop"], 0)
+                self.assertGreater(image.n_frames, 4)
+                initial = image.convert("RGB").getpixel((54, 108))
+                image.seek(image.n_frames - 1)
+                self.assertNotEqual(image.convert("RGB").getpixel((54, 108)), initial)

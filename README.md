@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/robot.svg" width="100%" alt="Anadi Tripathi · Machine learning · An engraved robot beside a neural network">
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/ml.svg" width="100%" alt="Anadi Tripathi · Machine learning · Neural network, causal attention and Gaussian distribution">
 </div>
 
 <div align="center">
@@ -68,5 +68,5 @@ I fit a four-parameter model to published measurements of sunflowers bending tow
 I built a browser in Python to trace a page from raw socket data to pixels, writing the HTML and CSS parsers, layout engine and renderer along the way.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/pollinator.svg" width="100%" alt="The pollinator. A bee visits days when I authored public commits. Darker green cells indicate more activity.">
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/pollinator.gif" width="100%" alt="The pollinator. A bee follows my public commit days and turns each active cell gold.">
 </div>

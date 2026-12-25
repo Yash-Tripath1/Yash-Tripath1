@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Build a self-contained preview from the actual README, not a hardcoded copy.
+"""Build a local preview from the actual README, not a hardcoded copy.
 
-Local SVGs, live snake SVGs and shields badges are embedded as data URIs. The
+SVGs are embedded and the animated calendar is loaded from the local assets folder. The
 result makes no external asset requests and supports dark/light switching.
 This renderer covers the Markdown/HTML subset used by this profile README.
 
@@ -57,6 +57,8 @@ def render_image(tag: str, offline: bool) -> str:
     src, alt = attrs.get("src", ""), html.escape(attrs.get("alt", "Profile asset"), quote=True)
     if src.startswith("data:"):
         return tag
+    if src.endswith("/assets/pollinator.gif"):
+        return f'<img src="assets/pollinator.gif" width="100%" alt="{alt}">'
     embedded = image_bytes(src, offline)
     if not embedded:
         label = alt

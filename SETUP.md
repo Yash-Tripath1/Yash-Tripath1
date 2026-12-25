@@ -1,6 +1,6 @@
 # Profile maintenance
 
-Edit README.md outside the OPEN_SOURCE markers. The header uses assets/desk.svg and respects reduced motion preferences. The snake workflow refreshes both themes on the output branch every 12 hours. Offline previews use a placeholder for the remote snake animation.
+Edit README.md outside the OPEN_SOURCE markers. The header uses assets/robot.svg. The pollinator shows public commits authored by Yash-Tripath1 over the last 37 weeks in UTC, using GitHub commit search. Run `python scripts/pollinator.py` to refresh it. Reduced motion displays a static calendar.
 
 The daily workflow runs at 02:17 UTC and also supports manual dispatch. It uses the built-in GitHub token to count public pull requests and issues outside the profile owner's account. Merged pull requests are a subset of submitted pull requests. The repository count covers both issues and pull requests.
 

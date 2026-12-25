@@ -41,6 +41,11 @@ jobs:
       - name: Refresh public contribution counts
         run: python3 scripts/gen_open_source.py --update-readme
 
+      - name: Update the pollinator from public commit dates
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/pollinator.py
+
       - name: Commit refreshed assets
         run: |
           git config user.name  "github-actions[bot]"

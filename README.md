@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/desk.svg" width="100%" alt="Anadi Tripathi · Machine learning · A sunflower, a text generator and a cup of coffee at dusk">
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/robot.svg" width="100%" alt="Anadi Tripathi · Machine learning · An engraved robot beside a neural network">
 </div>
 
 <div align="center">
@@ -67,11 +67,6 @@ I fit a four-parameter model to published measurements of sunflowers bending tow
 
 I built a browser in Python to trace a page from raw socket data to pixels, writing the HTML and CSS parsers, layout engine and renderer along the way.
 
-### Contribution trail
-
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/output/github-contribution-grid-snake.svg" width="100%" alt="A snake weaving through my GitHub contribution calendar">
-</picture>
+<img src="https://raw.githubusercontent.com/Yash-Tripath1/Yash-Tripath1/main/assets/pollinator.svg" width="100%" alt="The pollinator. A bee visits days when I authored public commits. Darker green cells indicate more activity.">
 </div>

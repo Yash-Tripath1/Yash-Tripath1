@@ -31,7 +31,7 @@ I’m studying Data Science at **IIT Madras** (BS) and Computer Applications at 
 <table>
 <tr>
 <td align="center" width="180"><strong>7</strong><br><a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Apr&amp;type=pullrequests">Pull requests</a></td>
-<td align="center" width="180"><strong>2</strong><br>PRs merged</td>
+<td align="center" width="180"><strong>3</strong><br>PRs merged</td>
 <td align="center" width="180"><strong>10</strong><br><a href="https://github.com/search?q=author%3AYash-Tripath1+is%3Apublic+-user%3Ayash-tripath1+is%3Aissue&amp;type=issues">Issues opened</a></td>
 <td align="center" width="180"><strong>13</strong><br>Repositories</td>
 </tr>
@@ -40,7 +40,10 @@ I’m studying Data Science at **IIT Madras** (BS) and Computer Applications at 
 </div>
 <!-- OPEN_SOURCE:END -->
 
-**Merged in [tech-pw/cryo #353](https://github.com/tech-pw/cryo/pull/353)** · I fixed a timing bug in the schema viewer so a delayed scroll skips a column that’s been replaced.
+**Selected merged pull requests**
+
+- [xulabs/edu #79](https://github.com/xulabs/edu/pull/79) — I added **BiologyToResearch** to the README’s Quick Links so new learners can find the curriculum directly from the project homepage.
+- [tech-pw/cryo #353](https://github.com/tech-pw/cryo/pull/353) — I fixed a timing bug that could make the schema viewer scroll to a column after it had been replaced.
 
 ### A small experiment
 

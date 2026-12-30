@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "user": "Yash-Tripath1",
-  "fetched_at": "2026-12-29T09:44:01+00:00",
+  "fetched_at": "2026-12-30T09:31:02+00:00",
   "scope": {
     "visibility": "public",
     "period": "all-time",
@@ -88,13 +88,6 @@
       "issues_opened": 1
     },
     {
-      "name": "JetBrains/thinkrail",
-      "url": "https://github.com/JetBrains/thinkrail",
-      "prs_opened": 1,
-      "prs_merged": 0,
-      "issues_opened": 0
-    },
-    {
       "name": "Kuberwastaken/planethunt",
       "url": "https://github.com/Kuberwastaken/planethunt",
       "prs_opened": 1,
@@ -107,6 +100,13 @@
       "prs_opened": 0,
       "prs_merged": 0,
       "issues_opened": 1
+    },
+    {
+      "name": "thinkrail/thinkrail",
+      "url": "https://github.com/thinkrail/thinkrail",
+      "prs_opened": 1,
+      "prs_merged": 0,
+      "issues_opened": 0
     }
   ],
   "queries": {
